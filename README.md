@@ -1,2 +1,7 @@
 # javaScript_ejercicios
-## repositorio con ejercicios realizados en clase de javaScript
+repositorio con ejercicios de javaScript
+
+## Temas
+- Variables
+- Funciones
+- Arrays
